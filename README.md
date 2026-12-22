@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/molar-resume-template?ref=github)
 
-![Molar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a29851-ffbb-763e-b92a-54ce662041eb/1797864993943.webp)
+![Molar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a29851-ffbb-763e-b92a-54ce662041eb/1797923586044.webp)
 
 [Download the sample PDF](molar-resume-template.pdf)
 
